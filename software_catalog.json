@@ -2,7 +2,7 @@
   "store_name": "Nexus Store",
   "developer": "André (Antigravity)",
   "schema_version": "3.0.0",
-  "updated_at": "2026-10-31T16:56:27-03:00",
+  "updated_at": "2026-12-10T14:18:00-03:00",
   "categories": [
     {
       "id": "games",
@@ -41,14 +41,15 @@
         "android",
         "windows"
       ],
-      "version": "0.9.10",
+      "version": "0.9.11",
       "android": {
-        "filename": "ThreadsDL_Android_v0.9.10.apk",
-        "size_mb": 26.4,
-        "version": "0.9.10",
-        "version_code": 1000,
+        "filename": "ThreadsDL_Android_v0.9.11.apk",
+        "size_mb": 58.3,
+        "version": "0.9.11",
+        "version_code": 1010,
         "package_name": "com.andre.threadsdl",
-        "sha256": "07106832784AAD91E2D84BBDA62009CE5D211D08957E08B08B9ABDB686C27DF4"
+        "sha256": "6F03940CF11250DF314119D591935298F0C5BC851BFCDDAF509CB0192ABD6886",
+        "download_url": "https://raw.githubusercontent.com/oandrematos/nexus-installers/main/ThreadsDL_Android_v0.9.11.apk"
       },
       "windows": {
         "filename": "ThreadsDL_v0.9.10_Installer.exe",
@@ -59,10 +60,10 @@
       },
       "github_repo": "ThreadsDL",
       "latest_changelog": [
-        "Fix definitivo na extração e download de vídeos dos Stories do Instagram (timeout estendido de 7s para 25s para Stories não cacheados)",
-        "Parser de blocos HTML SnapSave corrigido (class=download-items) preservando flag isVideo, thumbnail e link de cada item",
-        "Priorização automática de vídeo em perfis com múltiplos Stories mistos (fotos + vídeos) e fallback CDN via proxy rapidcdn",
-        "Atualização da rota pública Cloudflare OTA e limpeza de parâmetros mdxt em links de Stories"
+        "Correção do parser do Threads: isola mídias exclusivamente do post principal sem puxar vídeos de comentários",
+        "Fallback do Threads ajustado para baixar apenas a variante de maior resolução por mídia",
+        "Limpeza de interface e textos seguindo diretrizes antislop",
+        "Nova rota OTA resiliente via GitHub Raw/Releases com suporte ao cluster Nexus"
       ]
     },
     {
