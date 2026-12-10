@@ -808,13 +808,13 @@
         "android"
       ],
       "windows": {
-        "filename": "NexusChat_v2.0.1_Installer.exe",
+        "filename": "NexusChat_v2.0.4_Installer.exe",
         "size_mb": 27.86,
-        "version": "2.0.1",
+        "version": "2.0.4",
         "executable": "nexus_chat.exe",
         "sha256": "97F9CEA28770C224746701290C65B509095BBFA365170E4C2DB9144DA5BD557A",
         "updated_at": "2026-10-29 16:50:00",
-        "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.1/NexusChat_v2.0.1_Installer.exe"
+        "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.4/NexusChat_v2.0.4_Installer.exe"
       },
       "windows_canary": {
         "filename": "NexusChat_v1.6.15-canary_Canary_Installer.exe",
@@ -841,7 +841,7 @@
         "Navegacao e Pan fluidos: arrasto do documento pelo mouse totalmente continuo em qualquer nivel de zoom",
         "Transicao Fluent Hero com suavizacao Windhawk para visualizacao expandida no centro da tela"
       ],
-      "version": "2.0.1",
+      "version": "2.0.4",
       "banner": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/banner.png",
       "banner_card": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/banner_card.png",
       "icon_url": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/icon.png",
