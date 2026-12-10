@@ -48,7 +48,7 @@
         "version": "0.9.11",
         "version_code": 1010,
         "package_name": "com.andre.threadsdl",
-        "sha256": "6F03940CF11250DF314119D591935298F0C5BC851BFCDDAF509CB0192ABD6886",
+        "sha256": "5F517D2EC535C8A1E5020392E7FFDEA26FD0EC70028667528CB4E7AEB6E92DBF",
         "download_url": "https://raw.githubusercontent.com/oandrematos/nexus-installers/main/ThreadsDL_Android_v0.9.11.apk"
       },
       "windows": {
