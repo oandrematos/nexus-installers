@@ -2,7 +2,7 @@
   "store_name": "Nexus Store",
   "developer": "André (Antigravity)",
   "schema_version": "3.0.0",
-  "updated_at": "2026-12-11T15:04:43Z",
+  "updated_at": "2026-12-11T16:08:35Z",
   "categories": [
     {
       "id": "games",
@@ -808,13 +808,13 @@
         "android"
       ],
       "windows": {
-        "filename": "NexusChat_v2.0.10_Installer.exe",
-        "size_mb": 28.21,
-        "version": "2.0.10",
+        "filename": "NexusChat_v2.0.11_Installer.exe",
+        "size_mb": 28.17,
+        "version": "2.0.11",
         "executable": "nexus_chat.exe",
-        "sha256": "b554274181e791646fe0fa5247e467355ebd3d0084efe53cd06cbf601cdb27ce",
-        "updated_at": "2026-12-11T15:04:43Z",
-        "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.10/NexusChat_v2.0.10_Installer.exe"
+        "sha256": "95b2de966c14d7345818b4070cf987371415bcd869a725d9221fe6af6ba6dcc8",
+        "updated_at": "2026-12-11T16:08:35Z",
+        "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.11/NexusChat_v2.0.11_Installer.exe"
       },
       "windows_canary": {
         "filename": "NexusChat_v1.6.15-canary_Canary_Installer.exe",
@@ -836,8 +836,8 @@
           "Pacote Debian nativo homologado para o cluster Linux"
         ]
       },
-      "latest_changelog": "Ícone dinâmico por tema (icon_follows_theme) na janela, tray e taskbar; correção de OTA Linux (os error 2) para /proc/self/exe substituído.",
-      "version": "2.0.10",
+      "latest_changelog": "Acesso nativo às conversas do WhatsApp no Modo Code via --mcp-orchestrator com toggle em Configurações e Permissões (code_whatsapp_access).",
+      "version": "2.0.11",
       "banner": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/banner.png",
       "banner_card": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/banner_card.png",
       "icon_url": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/icon.png",
