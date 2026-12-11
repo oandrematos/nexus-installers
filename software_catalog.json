@@ -2,7 +2,7 @@
   "store_name": "Nexus Store",
   "developer": "André (Antigravity)",
   "schema_version": "3.0.0",
-  "updated_at": "2026-12-10T15:57:00-03:00",
+  "updated_at": "2026-12-10T21:30:29-03:00",
   "categories": [
     {
       "id": "games",
@@ -41,15 +41,15 @@
         "android",
         "windows"
       ],
-      "version": "0.9.12",
+      "version": "0.9.13",
       "android": {
-        "filename": "ThreadsDL_Android_v0.9.12.apk",
+        "filename": "ThreadsDL_Android_v0.9.13.apk",
         "size_mb": 58.3,
-        "version": "0.9.12",
-        "version_code": 3012,
+        "version": "0.9.13",
+        "version_code": 3013,
         "package_name": "com.andre.threadsdl",
-        "sha256": "E32F5A7E1FD6F59C2D80333318DCC5D6C1AA222C62503C34C9A75494EAD68A06",
-        "download_url": "https://raw.githubusercontent.com/oandrematos/nexus-installers/main/ThreadsDL_Android_v0.9.12.apk"
+        "sha256": "B801253FFDAC4B2485B1CD28617F40F1EDB4C9F220DB3B040159D260F2707B24",
+        "download_url": "https://raw.githubusercontent.com/oandrematos/nexus-installers/main/ThreadsDL_Android_v0.9.13.apk"
       },
       "windows": {
         "filename": "ThreadsDL_v0.9.10_Installer.exe",
@@ -60,9 +60,9 @@
       },
       "github_repo": "ThreadsDL",
       "latest_changelog": [
-        "Suporte a links /share/CODE do Threads com resolução automática de redirecionamento para /@user/post/CODE",
-        "Decodificação de entidades HTML numéricas em legendas do Threads",
-        "Isolamento de mídia exclusivo do post principal + rota OTA oficial v0.9.12"
+        "8 novos temas nativos sem brilho excessivo: Android 17 (Escuro/Claro), One UI (Escuro/Claro), HyperOS, Nothing Mono, Obsidian Neutro e Amber Forge",
+        "Limpeza visual /antislop: remocao de reflexos especulares forcados, botoes duplicados na AppBar e card de preview enxuto",
+        "Rota OTA simplificada exclusivamente para o catalogo publico do GitHub (oandrematos/nexus-installers)"
       ]
     },
     {
