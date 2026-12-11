@@ -2,7 +2,7 @@
   "store_name": "Nexus Store",
   "developer": "André (Antigravity)",
   "schema_version": "3.0.0",
-  "updated_at": "2026-12-10T21:40:03-03:00",
+  "updated_at": "2026-12-11T10:45:58-03:00",
   "categories": [
     {
       "id": "games",
@@ -808,13 +808,13 @@
         "android"
       ],
       "windows": {
-        "filename": "NexusChat_v2.0.4_Installer.exe",
-        "size_mb": 27.86,
-        "version": "2.0.4",
+        "filename": "NexusChat_v2.0.9_Installer.exe",
+        "size_mb": 28.21,
+        "version": "2.0.9",
         "executable": "nexus_chat.exe",
-        "sha256": "97F9CEA28770C224746701290C65B509095BBFA365170E4C2DB9144DA5BD557A",
-        "updated_at": "2026-10-29 16:50:00",
-        "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.4/NexusChat_v2.0.4_Installer.exe"
+        "sha256": "F8F59F59CAEA40ED8CE22978748573EA676781CFBECBE78F1495EBDA1E0B67F8",
+        "updated_at": "2026-12-11 10:45:58",
+        "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.9/NexusChat_v2.0.9_Installer.exe"
       },
       "windows_canary": {
         "filename": "NexusChat_v1.6.15-canary_Canary_Installer.exe",
@@ -837,11 +837,12 @@
         ]
       },
       "latest_changelog": [
-        "Visualizador de PDF nativo: zoom ultra-suave com a rodinha do mouse sem necessidade de tecla Shift",
-        "Navegacao e Pan fluidos: arrasto do documento pelo mouse totalmente continuo em qualquer nivel de zoom",
-        "Transicao Fluent Hero com suavizacao Windhawk para visualizacao expandida no centro da tela"
+        "Janela de Configurações redesenhada em 2 colunas estilo Antigravity e correção completa de overflow em Configurações de Agente/Harness",
+        "Sidebar do Modo Code redimensionável com status ao vivo e menu de contexto completo (Renomear, Fixar, Workspace, Fork, Mostrar no Modo Chat, Excluir)",
+        "Orquestração inter-sessões no Modo Code via MCP (--mcp-orchestrator), caixa de entrada automática e fallback padrão para $HOME quando sem pasta",
+        "Self-updater Linux compatível com /usr/bin via staging em cache do usuário e elevação segura com sudo/pkexec"
       ],
-      "version": "2.0.7",
+      "version": "2.0.9",
       "banner": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/banner.png",
       "banner_card": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/banner_card.png",
       "icon_url": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/icon.png",
