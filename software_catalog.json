@@ -2,7 +2,7 @@
   "store_name": "Nexus Store",
   "developer": "André (Antigravity)",
   "schema_version": "3.0.0",
-  "updated_at": "2026-12-10T21:30:29-03:00",
+  "updated_at": "2026-12-10T21:40:03-03:00",
   "categories": [
     {
       "id": "games",
@@ -41,15 +41,15 @@
         "android",
         "windows"
       ],
-      "version": "0.9.13",
+      "version": "0.9.14",
       "android": {
-        "filename": "ThreadsDL_Android_v0.9.13.apk",
+        "filename": "ThreadsDL_Android_v0.9.14.apk",
         "size_mb": 58.3,
-        "version": "0.9.13",
-        "version_code": 3013,
+        "version": "0.9.14",
+        "version_code": 3014,
         "package_name": "com.andre.threadsdl",
-        "sha256": "B801253FFDAC4B2485B1CD28617F40F1EDB4C9F220DB3B040159D260F2707B24",
-        "download_url": "https://raw.githubusercontent.com/oandrematos/nexus-installers/main/ThreadsDL_Android_v0.9.13.apk"
+        "sha256": "50E76F389521F0534F5CB9A89D2B7876AED4BA27B1E459BDC98B1CE749C730A0",
+        "download_url": "https://raw.githubusercontent.com/oandrematos/nexus-installers/main/ThreadsDL_Android_v0.9.14.apk"
       },
       "windows": {
         "filename": "ThreadsDL_v0.9.10_Installer.exe",
@@ -60,9 +60,9 @@
       },
       "github_repo": "ThreadsDL",
       "latest_changelog": [
-        "8 novos temas nativos sem brilho excessivo: Android 17 (Escuro/Claro), One UI (Escuro/Claro), HyperOS, Nothing Mono, Obsidian Neutro e Amber Forge",
-        "Limpeza visual /antislop: remocao de reflexos especulares forcados, botoes duplicados na AppBar e card de preview enxuto",
-        "Rota OTA simplificada exclusivamente para o catalogo publico do GitHub (oandrematos/nexus-installers)"
+        "Arquitetura Dual-Mode completa: todos os 10 temas com versão Clara e Escura (20 paletas WCAG AA)",
+        "Controle segmentado em pílula (Sistema · Claro · Escuro) com preview em tempo real no seletor de temas",
+        "Rota OTA pública via GitHub (oandrematos/nexus-installers)"
       ]
     },
     {
