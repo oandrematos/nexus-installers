@@ -2,7 +2,7 @@
   "store_name": "Nexus Store",
   "developer": "André (Antigravity)",
   "schema_version": "3.0.0",
-  "updated_at": "2026-12-11T19:11:41Z",
+  "updated_at": "2026-12-12T17:13:20Z",
   "categories": [
     {
       "id": "games",
@@ -808,13 +808,13 @@
         "android"
       ],
       "windows": {
-        "filename": "NexusChat_v2.0.12_Installer.exe",
-        "size_mb": 28.35,
-        "version": "2.0.12",
+        "filename": "NexusChat_v2.0.13_Installer.exe",
+        "size_mb": 28.12,
+        "version": "2.0.13",
         "executable": "nexus_chat.exe",
-        "sha256": "551399bedb30f0084b556e00fdb2993733fa1bc3b3043f73ac1b69f5f11d64f8",
-        "updated_at": "2026-12-11T19:11:41Z",
-        "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.12/NexusChat_v2.0.12_Installer.exe"
+        "sha256": "82c73c9dad7b1b84ac297a55e848a64a59b07b86fb733d2c7c05b49aed1b61af",
+        "updated_at": "2026-12-12T17:13:20Z",
+        "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.13/NexusChat_v2.0.13_Installer.exe"
       },
       "windows_canary": {
         "filename": "NexusChat_v1.6.15-canary_Canary_Installer.exe",
@@ -836,8 +836,8 @@
           "Pacote Debian nativo homologado para o cluster Linux"
         ]
       },
-      "latest_changelog": "OTA Windows confiável na 1ª tentativa: espera pela liberação do lock de nexus_chat.exe após taskkill e retry automático do instalador silencioso.",
-      "version": "2.0.12",
+      "latest_changelog": "Títulos automáticos no Modo Code (1ª interação, modelo configurável em IA & Agentes), ModelPicker corrigido, remoção de Build | Plan e alinhamento visual das mensagens.",
+      "version": "2.0.13",
       "banner": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/banner.png",
       "banner_card": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/banner_card.png",
       "icon_url": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/icon.png",
