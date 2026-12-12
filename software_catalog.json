@@ -2,7 +2,7 @@
   "store_name": "Nexus Store",
   "developer": "André (Antigravity)",
   "schema_version": "3.0.0",
-  "updated_at": "2026-12-12T17:13:20Z",
+  "updated_at": "2026-12-12T19:22:06Z",
   "categories": [
     {
       "id": "games",
@@ -808,13 +808,13 @@
         "android"
       ],
       "windows": {
-        "filename": "NexusChat_v2.0.13_Installer.exe",
-        "size_mb": 28.12,
-        "version": "2.0.13",
+        "filename": "NexusChat_v2.0.14_Installer.exe",
+        "size_mb": 28.11,
+        "version": "2.0.14",
         "executable": "nexus_chat.exe",
-        "sha256": "82c73c9dad7b1b84ac297a55e848a64a59b07b86fb733d2c7c05b49aed1b61af",
-        "updated_at": "2026-12-12T17:13:20Z",
-        "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.13/NexusChat_v2.0.13_Installer.exe"
+        "sha256": "9994119d7af606e7280f16185b68e06ca595d464a2f9516a78ead7376a7fa2b5",
+        "updated_at": "2026-12-12T19:22:06Z",
+        "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.14/NexusChat_v2.0.14_Installer.exe"
       },
       "windows_canary": {
         "filename": "NexusChat_v1.6.15-canary_Canary_Installer.exe",
@@ -836,8 +836,8 @@
           "Pacote Debian nativo homologado para o cluster Linux"
         ]
       },
-      "latest_changelog": "Títulos automáticos no Modo Code (1ª interação, modelo configurável em IA & Agentes), ModelPicker corrigido, remoção de Build | Plan e alinhamento visual das mensagens.",
-      "version": "2.0.13",
+      "latest_changelog": "Modo Code estilo Antigravity (blocos colapsáveis Trabalhou por Xs, fila Enfileirar/Enviar imediatamente, atalho Enter/Ctrl+Enter, espelhamento no Modo Chat e erros amigáveis para 429 RESOURCE_EXHAUSTED).",
+      "version": "2.0.14",
       "banner": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/banner.png",
       "banner_card": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/banner_card.png",
       "icon_url": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/icon.png",
