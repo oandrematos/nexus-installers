@@ -2,7 +2,7 @@
   "store_name": "Nexus Store",
   "developer": "André (Antigravity)",
   "schema_version": "3.0.0",
-  "updated_at": "2026-12-12T19:46:34Z",
+  "updated_at": "2026-12-12T20:05:45Z",
   "categories": [
     {
       "id": "games",
@@ -808,13 +808,13 @@
         "android"
       ],
       "windows": {
-        "filename": "NexusChat_v2.0.15_Installer.exe",
+        "filename": "NexusChat_v2.0.16_Installer.exe",
         "size_mb": 28.25,
-        "version": "2.0.15",
+        "version": "2.0.16",
         "executable": "nexus_chat.exe",
-        "sha256": "698e967594a2f4ec9d9d28042bc2095f7d856cd91177ba4e1f4513d5d119c88d",
-        "updated_at": "2026-12-12T19:46:34Z",
-        "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.15/NexusChat_v2.0.15_Installer.exe"
+        "sha256": "09296be3060ade0c2a8f75ba8747229cf23d8c28e9a094e63994eb876e82d366",
+        "updated_at": "2026-12-12T20:05:45Z",
+        "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.16/NexusChat_v2.0.16_Installer.exe"
       },
       "windows_canary": {
         "filename": "NexusChat_v1.6.15-canary_Canary_Installer.exe",
@@ -836,8 +836,8 @@
           "Pacote Debian nativo homologado para o cluster Linux"
         ]
       },
-      "latest_changelog": "Telemetria de tokens/custo/contexto, painel de Tasks da sessão, Fork por turno, seletor de aprovação (Manual | Automático | Acesso total) e updater inteligente por plataforma.",
-      "version": "2.0.15",
+      "latest_changelog": "OTA Linux em instalações de sistema (/usr/bin/nexus_chat e NexusChat OS /etc/nexuschat-os-release) sem exigir nexus_chat-portable.txt.",
+      "version": "2.0.16",
       "banner": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/banner.png",
       "banner_card": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/banner_card.png",
       "icon_url": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/icon.png",
