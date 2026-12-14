@@ -2,7 +2,7 @@
   "store_name": "Nexus Store",
   "developer": "André (Antigravity)",
   "schema_version": "3.0.0",
-  "updated_at": "2026-12-14T13:39:11Z",
+  "updated_at": "2026-12-14T16:46:44Z",
   "categories": [
     {
       "id": "games",
@@ -807,13 +807,13 @@
         "android"
       ],
       "windows": {
-        "filename": "NexusChat_v2.0.23_Installer.exe",
+        "filename": "NexusChat_v2.0.24_Installer.exe",
         "size_mb": 28.45,
-        "version": "2.0.23",
+        "version": "2.0.24",
         "executable": "nexus_chat.exe",
-        "sha256": "4d219d990c1337c2a6d08a56c200ec7070ecdccef589051fa8083adb176df7f7",
-        "updated_at": "2026-12-14T13:39:11Z",
-        "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.23/NexusChat_v2.0.23_Installer.exe"
+        "sha256": "9dae645c51b7c67aef1bb35cae4f1fed2fd9dcacef362e2af2615f94896adae5",
+        "updated_at": "2026-12-14T16:46:44Z",
+        "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.24/NexusChat_v2.0.24_Installer.exe"
       },
       "windows_canary": {
         "filename": "NexusChat_v1.6.15-canary_Canary_Installer.exe",
@@ -835,8 +835,8 @@
           "Pacote Debian nativo homologado para o cluster Linux"
         ]
       },
-      "latest_changelog": "Queue e Steer reais com fila visível acima do composer, telemetria real de tokens/custo/contexto do OpenCode com popover clicável, e composer compacto nos modos Code e Chat.",
-      "version": "2.0.23",
+      "latest_changelog": "Monitoramento & Tarefas Agendadas (intervalo, horário diário, cron 5 campos e novas mensagens WhatsApp) com execução em segundo plano, fila segura de confirmações e correção de digitação no Modo Code.",
+      "version": "2.0.24",
       "banner": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/banner.png",
       "banner_card": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/banner_card.png",
       "icon_url": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/icon.png",
