@@ -807,13 +807,13 @@
         "android"
       ],
       "windows": {
-        "filename": "NexusChat_v2.0.29_Installer.exe",
+        "filename": "NexusChat_v2.0.30_Installer.exe",
         "size_mb": 28.59,
-        "version": "2.0.29",
+        "version": "2.0.30",
         "executable": "nexus_chat.exe",
         "sha256": "f946399db23491eddbd670d9e9e21eba1953eb6de7b4a4f4f575345f9dddd14e",
         "updated_at": "2026-12-18T12:23:15Z",
-        "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.29/NexusChat_v2.0.29_Installer.exe"
+        "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.30/NexusChat_v2.0.30_Installer.exe"
       },
       "windows_canary": {
         "filename": "NexusChat_v1.6.15-canary_Canary_Installer.exe",
@@ -836,7 +836,7 @@
         ]
       },
       "latest_changelog": "Suporte ao motor OpenCode v2.6.3 (Rust/Rune) no Modo Code, redação automática de tokens em URLs/logs, backoff de logs do RelayClient e diagnóstico offline somente leitura.",
-      "version": "2.0.29",
+      "version": "2.0.30",
       "banner": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/banner.png",
       "banner_card": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/banner_card.png",
       "icon_url": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/icon.png",
