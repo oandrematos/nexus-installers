@@ -808,11 +808,11 @@
       ],
       "windows": {
         "filename": "NexusChat_v2.0.30_Installer.exe",
-        "size_mb": 28.59,
+        "size_mb": 28.58,
         "version": "2.0.30",
         "executable": "nexus_chat.exe",
-        "sha256": "f946399db23491eddbd670d9e9e21eba1953eb6de7b4a4f4f575345f9dddd14e",
-        "updated_at": "2026-12-18T12:23:15Z",
+        "sha256": "1bdfa33d30291afffafcee6a356c8c10fc432c052006db2a162492c6d607e10b",
+        "updated_at": "2026-12-18T21:12:11Z",
         "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.30/NexusChat_v2.0.30_Installer.exe"
       },
       "windows_canary": {
