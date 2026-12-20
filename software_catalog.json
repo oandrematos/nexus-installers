@@ -812,7 +812,7 @@
         "version": "2.0.31",
         "executable": "nexus_chat.exe",
         "sha256": "d29e416e46da6fc6e68b397f55470825803536630afa1953215e50e82b57c491",
-        "updated_at": "2026-12-18T21:12:11Z",
+        "updated_at": "2026-12-20T21:11:17Z",
         "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.31/NexusChat_v2.0.31_Installer.exe"
       },
       "windows_canary": {
