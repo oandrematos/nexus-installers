@@ -2,7 +2,7 @@
   "store_name": "Nexus Store",
   "developer": "André (Antigravity)",
   "schema_version": "3.0.0",
-  "updated_at": "2026-12-23T15:53:32Z",
+  "updated_at": "2026-12-23T15:55:29Z",
   "categories": [
     {
       "id": "games",
@@ -807,13 +807,13 @@
         "android"
       ],
       "windows": {
-        "filename": "NexusChat_v2.0.31_Installer.exe",
-        "size_mb": 28.24,
-        "version": "2.0.31",
+        "filename": "NexusChat_v2.0.32_Installer.exe",
+        "size_mb": 28.54,
+        "version": "2.0.32",
         "executable": "nexus_chat.exe",
-        "sha256": "d29e416e46da6fc6e68b397f55470825803536630afa1953215e50e82b57c491",
-        "updated_at": "2026-12-20T21:11:17Z",
-        "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.31/NexusChat_v2.0.31_Installer.exe"
+        "sha256": "6d7c111cacac2413630bc6fc24ada47667de0373a0720d0b25c3d77c9ec600c9",
+        "updated_at": "2026-12-23T15:55:29Z",
+        "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.32/NexusChat_v2.0.32_Installer.exe"
       },
       "windows_canary": {
         "filename": "NexusChat_v1.6.15-canary_Canary_Installer.exe",
