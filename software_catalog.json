@@ -2,7 +2,7 @@
   "store_name": "Nexus Store",
   "developer": "André (Antigravity)",
   "schema_version": "3.0.0",
-  "updated_at": "2026-12-20T21:10:59Z",
+  "updated_at": "2026-12-23T15:53:32Z",
   "categories": [
     {
       "id": "games",
@@ -826,8 +826,8 @@
       "linux": {
         "filename": "wappchat_0.5.3_amd64.deb",
         "package_deb": "wappchat_0.5.3_amd64.deb",
-        "size_mb": 38.53,
-        "version": "2.0.31",
+        "size_mb": 38.55,
+        "version": "2.0.32",
         "executable": "wappchat",
         "latest_changelog": [
           "Exposição nativa de porta CDP 9222 para automação por IA",
@@ -835,8 +835,8 @@
           "Pacote Debian nativo homologado para o cluster Linux"
         ]
       },
-      "latest_changelog": "Correção da atualização automática (OTA — fim do erro File exists os error 17) e privacidade aprimorada das Conversas trancadas (ocultas da lista principal e acessíveis apenas digitando o Código Secreto exato do celular na barra de busca).",
-      "version": "2.0.31",
+      "latest_changelog": "API local GET /api/messages paginada (limit até 500, offset, before/after, before_id), resposta com {messages, has_more, next_cursor, total_returned}, filtros from/to, has_media e type, e bloqueio 403 para conversas trancadas.",
+      "version": "2.0.32",
       "banner": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/banner.png",
       "banner_card": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/banner_card.png",
       "icon_url": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/icon.png",
