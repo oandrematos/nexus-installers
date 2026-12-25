@@ -2,7 +2,7 @@
   "store_name": "Nexus Store",
   "developer": "André (Antigravity)",
   "schema_version": "3.0.0",
-  "updated_at": "2026-12-23T15:55:29Z",
+  "updated_at": "2026-12-25T02:28:12Z",
   "categories": [
     {
       "id": "games",
@@ -826,17 +826,19 @@
       "linux": {
         "filename": "wappchat_0.5.3_amd64.deb",
         "package_deb": "wappchat_0.5.3_amd64.deb",
-        "size_mb": 38.55,
-        "version": "2.0.32",
+        "size_mb": 38.48,
+        "version": "2.0.33",
         "executable": "wappchat",
         "latest_changelog": [
           "Exposição nativa de porta CDP 9222 para automação por IA",
           "Script de automação CLI control_wappchat.py integrado",
           "Pacote Debian nativo homologado para o cluster Linux"
-        ]
+        ],
+        "updated_at": "2026-12-25T02:28:12Z",
+        "sha256": "a7d47bcaff4fb3122fc24234f7bc009864812c5e8c14489b0b62c660ea34a39b"
       },
-      "latest_changelog": "API local GET /api/messages paginada (limit até 500, offset, before/after, before_id), resposta com {messages, has_more, next_cursor, total_returned}, filtros from/to, has_media e type, e bloqueio 403 para conversas trancadas.",
-      "version": "2.0.32",
+      "latest_changelog": "Suporte ao proxy Open Warp (OPEN_WARP_PROXY_URL) para OpenCode Zen com fallback automático para kilo-auto/free, seletor unificado com todos os 445+ modelos do OpenCode (#variant, busca e agrupamento por provedor) e redação de credenciais de proxy e IPs não-loopback nos logs.",
+      "version": "2.0.33",
       "banner": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/banner.png",
       "banner_card": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/banner_card.png",
       "icon_url": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/icon.png",
