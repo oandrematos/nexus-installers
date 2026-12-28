@@ -860,19 +860,20 @@
         "fallback_download_url": "http://192.168.196.101/installers/NexusChat_Android_v0.3.11-alpha.apk"
       },
       "android_nightly": {
-        "filename": "NexusChat_Android_Nightly_v0.4.44.apk",
-        "version": "0.4.44-nightly",
-        "version_code": 62,
+        "filename": "NexusChat_Android_Nightly_v0.4.49.apk",
+        "version": "0.4.49-nightly",
+        "version_code": 63,
         "package_name": "com.nexus.chat.nightly",
-        "sha256": "6AC569F3C6BB59B1BDCF966964DBB6B6D370E8978F51804CA2D4A8EB904E3E94",
-        "size_mb": 69.21,
-        "download_url": "https://1drv.ms/u/c/7E3AF88ED490C9AC/IQCexd38iglHR52VnoogDYSUAekLpZUgVDadGJh5Sa8rIdk",
+        "sha256": "404496729412F3DE6B4D48BC184CA38DAB139BE41D74ADC96D899F436D166782",
+        "size_mb": 68.83,
+        "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/android-nightly-v0.4.49/NexusChat_Android_Nightly_v0.4.49.apk",
         "fallback_download_url": "http://192.168.196.101/installers/NexusChat_Android_Nightly_v0.4.44.apk",
         "latest_changelog": [
-          "Repete automaticamente até quatro vezes o pedido de histórico recente quando o telefone principal não responde, enquanto a conversa fica aberta.",
-          "Registra a chegada de respostas sob demanda e quantas mensagens de visualização única vieram no histórico.",
-          "Preserva mensagens de visualização única vindas no histórico mesmo quando o formato do conteúdo não é reconhecido.",
-          "Mostra marcadores sem payload de mídia como visualização única, sem simular uma foto ou vídeo recuperado."
+          "Liquid Glass cristalino (Haze 1.5.4 + refração óptica AGSL API 33+) e Frosted Glass mantendo todas as animações Skuld Motion 2.5.2.",
+          "Seletor ao vivo em Configurações (Sólido / Frosted / Liquid e Sistema / Completo / Reduzido) com atualização imediata sem reiniciar.",
+          "Abas Status/Atualizações (status@broadcast isolado, expiração 24h, RTL) e Comunidades (subgrupos expansíveis + selo Avisos).",
+          "Gravador de áudio (pausar/retomar + prévia com seek), editor de imagem antes de enviar e busca de membros em grupos.",
+          "Novo OTA público via oandrematos/nexus-installers (sem OneDrive), com cache diário e backoff exponencial."
         ]
       }
     },
