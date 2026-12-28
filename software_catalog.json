@@ -2,7 +2,7 @@
   "store_name": "Nexus Store",
   "developer": "André (Antigravity)",
   "schema_version": "3.0.0",
-  "updated_at": "2026-12-25T02:34:05Z",
+  "updated_at": "2026-12-28T14:25:58Z",
   "categories": [
     {
       "id": "games",
@@ -1599,25 +1599,33 @@
         "android"
       ],
       "android": {
-        "filename": "SymbianLauncher_Android_v0.3.57.apk",
-        "version": "0.3.57",
-        "version_code": 60,
+        "filename": "SymbianLauncher_Android_v0.3.72.apk",
+        "version": "0.3.72",
+        "version_code": 75,
         "package_name": "com.nexus.symbianlauncher",
-        "sha256": "DDF580411AAE640FDB4607F7726ABD341BAE86A00271B94F2619BE406A1E2E0C",
-        "size_mb": 25.97,
+        "sha256": "DC31712C2A896DB4065FE5433BD2B3DC6460B72EC4C29D3308AB36C7C86796E6",
+        "size_mb": 23.95,
         "latest_changelog": [
-          "Cartao flutuante de Opcoes fiel ao N8: botoes azuis embutidos dentro da moldura cinza arredondada com fresta da barra inferior visivel por baixo.",
-          "Fonte original Nokia Sans Title SmBd S60 aplicada em 100% da interface do launcher (incluindo todos os apps internos e dialogos).",
-          "Transicoes Symbian^3, gerenciador 'Aplicativos abertos (N)' igual ao N8 e bolinha verde nos apps em execucao."
+          "Fases 0-9 + auditoria Fase 8 (REV-01..REV-22): 41/41 testes JUnit aprovados e smoke-test Android 14 (API 34).",
+          "Nova tela dedicada de disparo de alarme (Parar / Adiar 10 min), banner in-app no Relogio e protecao foreground contra crashes.",
+          "Mensagens SMS N8 (S3MessagesScreen) conectada na rota real com seletor de SIM, multi-tap T9 e persistencia de rascunho/sessao.",
+          "Gerenciador de Tarefas (Recentes) com snapshots reais em proporcao integral (ContentScale.Fit), canonicalizacao de rotas e limpeza no Sair.",
+          "Calculadora N8 1:1 (fita com simbolo de multiplicacao x, Ultimo resultado, LCD 7-segmentos em retrato/paisagem).",
+          "OTA HTTPS exclusivo em oandrematos/nexus-installers com SHA-256 obrigatorio e cancelamento real de download.",
+          "Assinatura oficial de release propria (RSA-4096, SHA-256 CF:35:3B...): desinstale a v0.3.57/v0.3.60 uma unica vez antes de instalar a v0.3.72."
         ],
-        "download_url": "https://1drv.ms/u/c/7E3AF88ED490C9AC/IQAu8TJpaP53RL7Hmp6CaswhATmJ_vPU4AAhjBjR7yimU9Y",
-        "fallback_download_url": "https://yamaha-robertson-diana-sheer.trycloudflare.com/installers/SymbianLauncher_Android_v0.3.57.apk"
+        "download_url": "https://raw.githubusercontent.com/oandrematos/nexus-installers/main/SymbianLauncher_Android_v0.3.72.apk",
+        "fallback_download_url": "https://raw.githubusercontent.com/oandrematos/nexus-installers/main/SymbianLauncher_Android_v0.3.72.apk"
       },
-      "version": "0.3.57",
+      "version": "0.3.72",
       "latest_changelog": [
-        "Cartao flutuante de Opcoes fiel ao N8: botoes azuis embutidos dentro da moldura cinza arredondada com fresta da barra inferior visivel por baixo.",
-        "Fonte original Nokia Sans Title SmBd S60 aplicada em 100% da interface do launcher (incluindo todos os apps internos e dialogos).",
-        "Transicoes Symbian^3, gerenciador 'Aplicativos abertos (N)' igual ao N8 e bolinha verde nos apps em execucao."
+        "Fases 0-9 + auditoria Fase 8 (REV-01..REV-22): 41/41 testes JUnit aprovados e smoke-test Android 14 (API 34).",
+        "Nova tela dedicada de disparo de alarme (Parar / Adiar 10 min), banner in-app no Relogio e protecao foreground contra crashes.",
+        "Mensagens SMS N8 (S3MessagesScreen) conectada na rota real com seletor de SIM, multi-tap T9 e persistencia de rascunho/sessao.",
+        "Gerenciador de Tarefas (Recentes) com snapshots reais em proporcao integral (ContentScale.Fit), canonicalizacao de rotas e limpeza no Sair.",
+        "Calculadora N8 1:1 (fita com simbolo de multiplicacao x, Ultimo resultado, LCD 7-segmentos em retrato/paisagem).",
+        "OTA HTTPS exclusivo em oandrematos/nexus-installers com SHA-256 obrigatorio e cancelamento real de download.",
+        "Assinatura oficial de release propria (RSA-4096, SHA-256 CF:35:3B...): desinstale a v0.3.57/v0.3.60 uma unica vez antes de instalar a v0.3.72."
       ],
       "banner": "",
       "banner_card": "",
