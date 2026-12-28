@@ -2,7 +2,7 @@
   "store_name": "Nexus Store",
   "developer": "André (Antigravity)",
   "schema_version": "3.0.0",
-  "updated_at": "2026-12-28T14:25:58Z",
+  "updated_at": "2026-12-28T20:08:53Z",
   "categories": [
     {
       "id": "games",
@@ -826,19 +826,19 @@
       "linux": {
         "filename": "wappchat_0.5.3_amd64.deb",
         "package_deb": "wappchat_0.5.3_amd64.deb",
-        "size_mb": 38.48,
-        "version": "2.0.33",
+        "size_mb": 38.56,
+        "version": "2.0.34",
         "executable": "wappchat",
         "latest_changelog": [
           "Exposição nativa de porta CDP 9222 para automação por IA",
           "Script de automação CLI control_wappchat.py integrado",
           "Pacote Debian nativo homologado para o cluster Linux"
         ],
-        "updated_at": "2026-12-25T02:28:12Z",
-        "sha256": "a7d47bcaff4fb3122fc24234f7bc009864812c5e8c14489b0b62c660ea34a39b"
+        "updated_at": "2026-12-28T20:08:53Z",
+        "sha256": "c69406c7ae970af5c7e4216f63cfceb61963449339811e6ee6a855e92d47bd10"
       },
-      "latest_changelog": "Suporte ao proxy Open Warp (OPEN_WARP_PROXY_URL) para OpenCode Zen com fallback automático para kilo-auto/free, seletor unificado com todos os 445+ modelos do OpenCode (#variant, busca e agrupamento por provedor) e redação de credenciais de proxy e IPs não-loopback nos logs.",
-      "version": "2.0.33",
+      "latest_changelog": "Onda 6 Fase 1: vídeos MP4 com faststart automático (dimensões/duração) e ação Copiar vídeo, pausar gravação de áudio e ouvir prévia + seek arrastando na waveform, edição de legenda de mídia (15 min), formatação ao vivo com Ctrl+B/Ctrl+I, cópia de trecho com formatação e miniaturas nas citações.",
+      "version": "2.0.34",
       "banner": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/banner.png",
       "banner_card": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/banner_card.png",
       "icon_url": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/icon.png",
