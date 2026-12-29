@@ -2,7 +2,7 @@
   "store_name": "Nexus Store",
   "developer": "André (Antigravity)",
   "schema_version": "3.0.0",
-  "updated_at": "2026-12-29T02:51:03Z",
+  "updated_at": "2026-12-29T22:42:00Z",
   "categories": [
     {
       "id": "games",
@@ -860,19 +860,19 @@
         "fallback_download_url": "http://192.168.196.101/installers/NexusChat_Android_v0.3.11-alpha.apk"
       },
       "android_nightly": {
-        "filename": "NexusChat_Android_Nightly_v0.4.50.apk",
-        "version": "0.4.50-nightly",
-        "version_code": 64,
+        "filename": "NexusChat_Android_Nightly_v0.4.51.apk",
+        "version": "0.4.51-nightly",
+        "version_code": 65,
         "package_name": "com.nexus.chat.nightly",
-        "sha256": "1818F86A2833D3355D5F6E8E1C7A18E67590292F0B5D6E961632BC6041F877C6",
-        "size_mb": 68.37,
-        "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/android-nightly-v0.4.50/NexusChat_Android_Nightly_v0.4.50.apk",
-        "fallback_download_url": "http://192.168.196.101/installers/NexusChat_Android_Nightly_v0.4.44.apk",
+        "sha256": "B07465016B7C2E071F233E4962D65E5A8E2E4A5D548EF1D2E0020CD5C3C09D9E",
+        "size_mb": 69.91,
+        "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/android-nightly-v0.4.51/NexusChat_Android_Nightly_v0.4.51.apk",
+        "fallback_download_url": "http://192.168.196.101/installers/NexusChat_Android_Nightly_v0.4.50.apk",
         "latest_changelog": [
-          "Correção cirúrgica Liquid Glass / Frosted (Pixel): blur Haze 1.5.4 somente no backdrop real, textos e ícones 100% nítidos.",
-          "Animações Skuld Motion 2.5.2 ativas em LIQUID, FROSTED e SOLID (desligadas apenas sob movimento reduzido).",
-          "NexusLiquidSwitch em todos os toggles e LiquidMorphOverflowMenu redondo que se transforma no menu.",
-          "Eliminado vidro sobre vidro na busca, auto-referência Haze em Configurações e alinhamento de ícones da topBar (40dp)."
+          "Correção do retângulo claro no campo Liquid Glass/Frosted: sombra HWUI translúcida substituída por sombra suave desenhada (clipPath) fora da silhueta; sombra real só no modo Sólido.",
+          "Ajuste de contraste: preview de material e botão TONAL legíveis no modo Sólido.",
+          "Validação real no S25 FE (SM-S731B): campo de pesquisa claro/escuro uniforme, toggles/slider/diálogo Liquid Glass animados, Conversa/Perfis/Status OK; sem FATAL/AndroidRuntime no logcat.",
+          "APK 0.4.51 instalado nos dois aparelhos autorizados (S25 FE e S26+). Build + testDebugUnitTest Gradle OK."
         ]
       }
     },
