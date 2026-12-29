@@ -2,7 +2,7 @@
   "store_name": "Nexus Store",
   "developer": "André (Antigravity)",
   "schema_version": "3.0.0",
-  "updated_at": "2026-12-28T21:49:15Z",
+  "updated_at": "2026-12-29T00:17:18Z",
   "categories": [
     {
       "id": "games",
@@ -826,19 +826,19 @@
       "linux": {
         "filename": "wappchat_0.5.3_amd64.deb",
         "package_deb": "wappchat_0.5.3_amd64.deb",
-        "size_mb": 38.7,
-        "version": "2.0.35",
+        "size_mb": 38.78,
+        "version": "2.0.36",
         "executable": "wappchat",
         "latest_changelog": [
           "Exposição nativa de porta CDP 9222 para automação por IA",
           "Script de automação CLI control_wappchat.py integrado",
           "Pacote Debian nativo homologado para o cluster Linux"
         ],
-        "updated_at": "2026-12-28T21:44:57Z",
-        "sha256": "b75d8a8d6155c1377f4788f5a33d19db87f86208f2e4656fce32755b7a8d99a0"
+        "updated_at": "2026-12-29T00:17:18Z",
+        "sha256": "9129dffd1feae755d5b5b18c3ace681aad06b23199c531fdc724afcdd8828fd7"
       },
-      "latest_changelog": "Onda 6 Fase 2: editor de imagem antes de enviar (caneta, marca-texto, setas, retângulo e pixelar), fotos e vídeos em visualização única (1x), envio e gestão de cartões vCard + excluir contato, fixar mensagem (24h/7d/30d), entrar em grupo por convite, busca em membros (Ver todos) e arrastar arquivo sobre conversa.",
-      "version": "2.0.35",
+      "latest_changelog": "Onda 6 Sub-onda 3A: visualização dedicada de Status (24h, texto com cor/RTL, imagem e vídeo), agrupamento de Comunidades em Grupos (expandir/recolher, fixar, selo Avisos e renomeação ao vivo) e seção Áudio & Vídeo (VoIP) com seleção de microfone/alto-falante/câmera, AGC anti-clipping e keep-awake.",
+      "version": "2.0.36",
       "banner": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/banner.png",
       "banner_card": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/banner_card.png",
       "icon_url": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/icon.png",
