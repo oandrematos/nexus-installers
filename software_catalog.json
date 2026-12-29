@@ -860,20 +860,19 @@
         "fallback_download_url": "http://192.168.196.101/installers/NexusChat_Android_v0.3.11-alpha.apk"
       },
       "android_nightly": {
-        "filename": "NexusChat_Android_Nightly_v0.4.49.apk",
-        "version": "0.4.49-nightly",
-        "version_code": 63,
+        "filename": "NexusChat_Android_Nightly_v0.4.50.apk",
+        "version": "0.4.50-nightly",
+        "version_code": 64,
         "package_name": "com.nexus.chat.nightly",
-        "sha256": "404496729412F3DE6B4D48BC184CA38DAB139BE41D74ADC96D899F436D166782",
-        "size_mb": 68.83,
-        "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/android-nightly-v0.4.49/NexusChat_Android_Nightly_v0.4.49.apk",
+        "sha256": "1818F86A2833D3355D5F6E8E1C7A18E67590292F0B5D6E961632BC6041F877C6",
+        "size_mb": 68.37,
+        "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/android-nightly-v0.4.50/NexusChat_Android_Nightly_v0.4.50.apk",
         "fallback_download_url": "http://192.168.196.101/installers/NexusChat_Android_Nightly_v0.4.44.apk",
         "latest_changelog": [
-          "Liquid Glass cristalino (Haze 1.5.4 + refração óptica AGSL API 33+) e Frosted Glass mantendo todas as animações Skuld Motion 2.5.2.",
-          "Seletor ao vivo em Configurações (Sólido / Frosted / Liquid e Sistema / Completo / Reduzido) com atualização imediata sem reiniciar.",
-          "Abas Status/Atualizações (status@broadcast isolado, expiração 24h, RTL) e Comunidades (subgrupos expansíveis + selo Avisos).",
-          "Gravador de áudio (pausar/retomar + prévia com seek), editor de imagem antes de enviar e busca de membros em grupos.",
-          "Novo OTA público via oandrematos/nexus-installers (sem OneDrive), com cache diário e backoff exponencial."
+          "Correção cirúrgica Liquid Glass / Frosted (Pixel): blur Haze 1.5.4 somente no backdrop real, textos e ícones 100% nítidos.",
+          "Animações Skuld Motion 2.5.2 ativas em LIQUID, FROSTED e SOLID (desligadas apenas sob movimento reduzido).",
+          "NexusLiquidSwitch em todos os toggles e LiquidMorphOverflowMenu redondo que se transforma no menu.",
+          "Eliminado vidro sobre vidro na busca, auto-referência Haze em Configurações e alinhamento de ícones da topBar (40dp)."
         ]
       }
     },
