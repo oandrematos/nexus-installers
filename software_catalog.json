@@ -826,19 +826,19 @@
       "linux": {
         "filename": "wappchat_0.5.3_amd64.deb",
         "package_deb": "wappchat_0.5.3_amd64.deb",
-        "size_mb": 38.78,
-        "version": "2.0.36",
+        "size_mb": 38.79,
+        "version": "2.0.37",
         "executable": "wappchat",
         "latest_changelog": [
           "Exposição nativa de porta CDP 9222 para automação por IA",
           "Script de automação CLI control_wappchat.py integrado",
           "Pacote Debian nativo homologado para o cluster Linux"
         ],
-        "updated_at": "2026-12-29T00:17:18Z",
-        "sha256": "9129dffd1feae755d5b5b18c3ace681aad06b23199c531fdc724afcdd8828fd7"
+        "updated_at": "2026-12-29T02:30:24Z",
+        "sha256": "4eaef948b98b0e2624c43eb56d06613fa1ba2dec4c73b9e168d1043b6452e8ce"
       },
-      "latest_changelog": "Onda 6 Sub-onda 3A: visualização dedicada de Status (24h, texto com cor/RTL, imagem e vídeo), agrupamento de Comunidades em Grupos (expandir/recolher, fixar, selo Avisos e renomeação ao vivo) e seção Áudio & Vídeo (VoIP) com seleção de microfone/alto-falante/câmera, AGC anti-clipping e keep-awake.",
-      "version": "2.0.36",
+      "latest_changelog": "Onda 7 Desktop: Liquid Glass padrão, Frosted Glass leve e Sólido; Skuld Motion 2.5.2 (jelly_segment, MotionProgress e contraste AA sem dim em vidro); POST /api/v1/media seguro com faststart; módulos multi-conta, figurinhas e câmera.",
+      "version": "2.0.37",
       "banner": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/banner.png",
       "banner_card": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/banner_card.png",
       "icon_url": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/icon.png",
