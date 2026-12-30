@@ -2,7 +2,7 @@
   "store_name": "Nexus Store",
   "developer": "André (Antigravity)",
   "schema_version": "3.0.0",
-  "updated_at": "2026-12-30T03:32:41Z",
+  "updated_at": "2026-12-30T03:59:14Z",
   "categories": [
     {
       "id": "games",
@@ -807,13 +807,13 @@
         "android"
       ],
       "windows": {
-        "filename": "NexusChat_v2.0.37_Installer.exe",
-        "size_mb": 28.94,
-        "version": "2.0.37",
+        "filename": "NexusChat_v2.0.38_Installer.exe",
+        "size_mb": 29.09,
+        "version": "2.0.38",
         "executable": "nexus_chat.exe",
-        "sha256": "1897d2f0d5d4e2bc10d8af588d47ab5b2d42841a2322859f55a838c9a6818c40",
-        "updated_at": "2026-12-29T02:51:03Z",
-        "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.37/NexusChat_v2.0.37_Installer.exe"
+        "sha256": "8bfad6f80aac772c893b01794482ad3182d8d58b6a026d1d213fa50c35f47523",
+        "updated_at": "2026-12-30T03:59:14Z",
+        "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.38/NexusChat_v2.0.38_Installer.exe"
       },
       "windows_canary": {
         "filename": "NexusChat_v1.6.15-canary_Canary_Installer.exe",
@@ -838,8 +838,8 @@
         "sha256": "443b78a73d82ff76366974f1507e4236babdaa9cd9c560ea02980ac2e783c845",
         "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.38/nexus_chat-v2.0.38-x86_64-unknown-linux-gnu.tar.gz"
       },
-      "latest_changelog": "Onda 7 Desktop: Liquid Glass padrão, Frosted Glass leve e Sólido; Skuld Motion 2.5.2 (jelly_segment, MotionProgress e contraste AA sem dim em vidro); POST /api/v1/media seguro com faststart; módulos multi-conta, figurinhas e câmera.",
-      "version": "2.0.37",
+      "latest_changelog": "v2.0.38 Desktop (Linux + Windows): Liquid Glass GLSL real, Skuld Motion 2.7.3 (origem e destino + Material e Movimento independentes), Configurações redesenhadas e Fases 1 a 6 do plano ZapFast Plus (sem tradutor, sem figurinhas de áudio e sem áudios GPL-2.0 do Pidgin).",
+      "version": "2.0.38",
       "banner": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/banner.png",
       "banner_card": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/banner_card.png",
       "icon_url": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/icon.png",
