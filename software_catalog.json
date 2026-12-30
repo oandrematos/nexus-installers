@@ -2,7 +2,7 @@
   "store_name": "Nexus Store",
   "developer": "André (Antigravity)",
   "schema_version": "3.0.0",
-  "updated_at": "2026-12-30T22:20:10Z",
+  "updated_at": "2026-12-30T23:36:52Z",
   "categories": [
     {
       "id": "games",
@@ -824,20 +824,19 @@
         "sha256": "0CF10EB2E7D46A5221C4B7DFB022B2A29E41158B6F0F2BAF765B381F586F496F"
       },
       "linux": {
-        "filename": "nexus_chat-v2.0.40-x86_64-unknown-linux-gnu.tar.gz",
+        "filename": "nexus_chat-v2.0.41-x86_64-unknown-linux-gnu.tar.gz",
         "package_deb": "wappchat_0.5.3_amd64.deb",
         "size_mb": 39.19,
-        "version": "2.0.40",
+        "version": "2.0.41",
         "executable": "nexus_chat",
         "latest_changelog": [
-          "Paridade visual Windows = Linux (dock lateral, bolha [Ajustes + Perfil], super-bolha e barra customizada)",
-          "Dock ativo a partir de 720 px para funcionar tambem em meia tela"
+          "Correcao da rolagem com a roda do mouse dentro de Configuracoes (super-bolha)"
         ],
-        "updated_at": "2026-12-30T22:13:34Z",
-        "sha256": "34365d337c4aa5c2851c78013d303844f79d7ce52eb37f3dd7da7bcdcca6121a",
-        "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.40/nexus_chat-v2.0.40-x86_64-unknown-linux-gnu.tar.gz"
+        "updated_at": "2026-12-30T23:36:52Z",
+        "sha256": "be0eba9327be88570f09b4d0f62eb12696bb39c8656dac4edecdde6061698047",
+        "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.41/nexus_chat-v2.0.41-x86_64-unknown-linux-gnu.tar.gz"
       },
-      "latest_changelog": "v2.0.40 Desktop (Linux + Windows): paridade visual Windows = Linux com dock lateral, bolha [Ajustes + Perfil], super-bolha de Configuracoes, barra de titulo customizada e corte minimo de largura em 720 px.",
+      "latest_changelog": "v2.0.41 (Linux publicado, Windows em compilacao): corrigida a rolagem com a roda do mouse dentro da super-bolha de Configuracoes (Estavel + Beta).",
       "version": "2.0.40",
       "banner": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/banner.png",
       "banner_card": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/banner_card.png",
