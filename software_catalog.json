@@ -2,7 +2,7 @@
   "store_name": "Nexus Store",
   "developer": "André (Antigravity)",
   "schema_version": "3.0.0",
-  "updated_at": "2026-12-30T01:56:00Z",
+  "updated_at": "2026-12-30T03:32:41Z",
   "categories": [
     {
       "id": "games",
@@ -824,18 +824,19 @@
         "sha256": "0CF10EB2E7D46A5221C4B7DFB022B2A29E41158B6F0F2BAF765B381F586F496F"
       },
       "linux": {
-        "filename": "wappchat_0.5.3_amd64.deb",
+        "filename": "nexus_chat-v2.0.38-x86_64-unknown-linux-gnu.tar.gz",
         "package_deb": "wappchat_0.5.3_amd64.deb",
-        "size_mb": 38.79,
-        "version": "2.0.37",
+        "size_mb": 39.38,
+        "version": "2.0.38",
         "executable": "wappchat",
         "latest_changelog": [
-          "Exposição nativa de porta CDP 9222 para automação por IA",
-          "Script de automação CLI control_wappchat.py integrado",
-          "Pacote Debian nativo homologado para o cluster Linux"
+          "Liquid Glass GLSL real, barras flutuantes e Skuld Motion 2.7.3 com continuidade origem e destino",
+          "Controles independentes de Material (Liquid, Frosted, Sólido Android 17) e Movimento, e Configurações redesenhadas",
+          "Paridade ZapFast Plus Fases 1 a 6 (sem tradutor, sem figurinhas de áudio, sem áudios GPL-2.0 do Pidgin)"
         ],
-        "updated_at": "2026-12-29T02:30:24Z",
-        "sha256": "4eaef948b98b0e2624c43eb56d06613fa1ba2dec4c73b9e168d1043b6452e8ce"
+        "updated_at": "2026-12-30T03:32:41Z",
+        "sha256": "443b78a73d82ff76366974f1507e4236babdaa9cd9c560ea02980ac2e783c845",
+        "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.38/nexus_chat-v2.0.38-x86_64-unknown-linux-gnu.tar.gz"
       },
       "latest_changelog": "Onda 7 Desktop: Liquid Glass padrão, Frosted Glass leve e Sólido; Skuld Motion 2.5.2 (jelly_segment, MotionProgress e contraste AA sem dim em vidro); POST /api/v1/media seguro com faststart; módulos multi-conta, figurinhas e câmera.",
       "version": "2.0.37",
