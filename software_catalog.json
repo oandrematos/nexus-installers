@@ -2,7 +2,7 @@
   "store_name": "Nexus Store",
   "developer": "André (Antigravity)",
   "schema_version": "3.0.0",
-  "updated_at": "2026-12-30T22:13:34Z",
+  "updated_at": "2026-12-30T22:20:10Z",
   "categories": [
     {
       "id": "games",
@@ -807,13 +807,13 @@
         "android"
       ],
       "windows": {
-        "filename": "NexusChat_v2.0.39_Installer.exe",
-        "size_mb": 29.16,
-        "version": "2.0.39",
+        "filename": "NexusChat_v2.0.40_Installer.exe",
+        "size_mb": 29.09,
+        "version": "2.0.40",
         "executable": "nexus_chat.exe",
-        "sha256": "95d680fde8060f36058b07bceaec649300afddd9cd530ee2bd34a755963cce3f",
-        "updated_at": "2026-12-30T20:08:53Z",
-        "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.39/NexusChat_v2.0.39_Installer.exe"
+        "sha256": "b21fbaa435d66e273fd10b22a1fbde3366663e08436c872d99cd75e430f7eedf",
+        "updated_at": "2026-12-30T22:20:10Z",
+        "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.40/NexusChat_v2.0.40_Installer.exe"
       },
       "windows_canary": {
         "filename": "NexusChat_v1.6.15-canary_Canary_Installer.exe",
@@ -837,8 +837,8 @@
         "sha256": "34365d337c4aa5c2851c78013d303844f79d7ce52eb37f3dd7da7bcdcca6121a",
         "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.40/nexus_chat-v2.0.40-x86_64-unknown-linux-gnu.tar.gz"
       },
-      "latest_changelog": "v2.0.40 (Linux publicado, Windows em compilacao): paridade visual Windows = Linux com dock lateral, bolha [Ajustes + Perfil], super-bolha, barra de titulo customizada e corte minimo de largura em 720 px.",
-      "version": "2.0.39",
+      "latest_changelog": "v2.0.40 Desktop (Linux + Windows): paridade visual Windows = Linux com dock lateral, bolha [Ajustes + Perfil], super-bolha de Configuracoes, barra de titulo customizada e corte minimo de largura em 720 px.",
+      "version": "2.0.40",
       "banner": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/banner.png",
       "banner_card": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/banner_card.png",
       "icon_url": "https://raw.githubusercontent.com/oandrematos/NexusAppHub/main/assets/showcase/wappchat/icon.png",
