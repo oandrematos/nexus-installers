@@ -1,12 +1,12 @@
 {
   "channel": "beta",
-  "version": "2.0.42-beta.6",
-  "updated_at": "2026-12-31T19:41:12Z",
+  "version": "2.0.42-beta.7",
+  "updated_at": "2026-12-31T21:24:28Z",
   "linux": {
-    "version": "2.0.42-beta.6",
-    "filename": "nexus_chat-v2.0.42-beta.6-x86_64-unknown-linux-gnu.tar.gz",
-    "sha256": "b5e92fe05b3b33867872b7141ed91b374eb50839b5b8e63104fe40cffaace079",
-    "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.42-beta.6/nexus_chat-v2.0.42-beta.6-x86_64-unknown-linux-gnu.tar.gz"
+    "version": "2.0.42-beta.7",
+    "filename": "nexus_chat-v2.0.42-beta.7-x86_64-unknown-linux-gnu.tar.gz",
+    "sha256": "3df375aaac0331fdd457bdf4c69e6f23c1be7f84a353b31fbb281aaf9bfc1b7b",
+    "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.42-beta.7/nexus_chat-v2.0.42-beta.7-x86_64-unknown-linux-gnu.tar.gz"
   },
   "windows": {
     "version": "2.0.42-beta.6",
