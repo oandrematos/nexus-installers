@@ -1,7 +1,7 @@
 {
   "channel": "beta",
   "version": "2.0.42-beta.7",
-  "updated_at": "2026-12-31T21:24:28Z",
+  "updated_at": "2026-12-31T21:30:43Z",
   "linux": {
     "version": "2.0.42-beta.7",
     "filename": "nexus_chat-v2.0.42-beta.7-x86_64-unknown-linux-gnu.tar.gz",
@@ -9,9 +9,9 @@
     "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.42-beta.7/nexus_chat-v2.0.42-beta.7-x86_64-unknown-linux-gnu.tar.gz"
   },
   "windows": {
-    "version": "2.0.42-beta.6",
-    "filename": "NexusChat_v2.0.42-beta.6_Beta_Installer.exe",
-    "sha256": "a35243ab6d84a4f6301c1836208624044c24f4c4e641ea80d04608c167c79c76",
-    "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.42-beta.6/NexusChat_v2.0.42-beta.6_Beta_Installer.exe"
+    "version": "2.0.42-beta.7",
+    "filename": "NexusChat_v2.0.42-beta.7_Beta_Installer.exe",
+    "sha256": "ebd694ff0094eb4dfb4cdfaf7f68f585d6afd7e038a45c79753f1e2a4e60bbd5",
+    "download_url": "https://github.com/oandrematos/nexus-installers/releases/download/v2.0.42-beta.7/NexusChat_v2.0.42-beta.7_Beta_Installer.exe"
   }
 }
